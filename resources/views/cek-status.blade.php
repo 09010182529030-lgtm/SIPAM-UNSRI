@@ -187,7 +187,7 @@
         .container {
             width: 90%;
             max-width: 1050px;
-            margin: -55px auto 70px;
+            margin: 0 auto 70px;
             position: relative;
         }
 
@@ -592,7 +592,7 @@
 
             .container {
                 width: 92%;
-                margin-top: -42px;
+                margin-top: 0;
             }
 
             .hero {
@@ -656,6 +656,7 @@
 
     </style>
     <link rel="stylesheet" href="{{ asset('css/sipam-theme.css') }}">
+    <style> .container { margin-top: 0 !important; } </style>
 
 </head>
 

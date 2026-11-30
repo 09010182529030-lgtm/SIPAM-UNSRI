@@ -162,7 +162,7 @@
             z-index: 1;
             width: 84%;
             max-width: 1000px;
-            margin: -50px auto 76px;
+            margin: 0 auto 76px;
         }
 
         .content-card {
@@ -370,7 +370,7 @@
 
             .content {
                 width: 92%;
-                margin-top: -42px;
+                margin-top: 0;
                 margin-bottom: 48px;
             }
 
@@ -407,6 +407,7 @@
         }
     </style>
     <link rel="stylesheet" href="{{ asset('css/sipam-theme.css') }}">
+    <style> .content { margin-top: 0 !important; } </style>
 </head>
 <body>
     <nav>
