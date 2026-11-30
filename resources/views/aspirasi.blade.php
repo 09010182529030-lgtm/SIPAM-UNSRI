@@ -752,7 +752,7 @@
                     >{{ old('isi') }}</textarea>
 
                     <div class="hint">
-                        💡 Sampaikan aspirasi dengan jelas, sopan, dan konstruktif.
+                         Sampaikan aspirasi dengan jelas, sopan, dan konstruktif.
                     </div>
 
                 </div>
